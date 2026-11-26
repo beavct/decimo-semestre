@@ -1,3 +1,6 @@
 [submodule "engenharia-de-software-mac5783/projeto/CultHub"]
 	path = engenharia-de-software-mac5783/projeto/CultHub
 	url = https://github.com/Software-Engineering-USP/CultHub
+[submodule "cibersegurança-e-privacidade-mac6988/MAC6988-ep2"]
+	path = cibersegurança-e-privacidade-mac6988/MAC6988-ep2
+	url = https://github.com/beavct/MAC6988-ep2.git
